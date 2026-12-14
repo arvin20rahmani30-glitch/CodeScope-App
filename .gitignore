@@ -1,0 +1,23 @@
+# Dependencies and generated output
+node_modules/
+dist/
+release/
+test/.tmp-*/
+
+# Generated test screenshots
+test/electron/*.png
+test/e2e/*.png
+
+# Local data and logs
+*.log
+out.json
+
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
+
+# OS metadata
+.DS_Store
+Thumbs.db
