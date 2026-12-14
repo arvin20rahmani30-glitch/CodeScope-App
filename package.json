@@ -24,14 +24,14 @@
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "@types/three": "^0.170.0",
+    "@types/three": "^0.187.0",
     "electron": "^45.7.0",
     "electron-builder": "26.18.0",
     "esbuild": "^0.25.0",
     "playwright-core": "^1.50.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "three": "^0.170.0"
+    "three": "^0.187.0"
   },
   "main": "dist/main/main.cjs",
   "build": {
