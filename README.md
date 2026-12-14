@@ -2,7 +2,7 @@
 
 **Explore a JavaScript / TypeScript codebase as an interactive map — and always know how sure each connection is.**
 
-> **Project status: 0.5.2 — release candidate.** CodeScope is a Windows desktop application for read-only static analysis and interactive code visualization. TypeScript validation, 15 browser UI tests, the Electron smoke test, 11 hygiene tests, and the dependency audit (0 reported vulnerabilities) have passed. The latest full unit-test run passed 77/80; three symlink tests could not create links because this Windows session lacks symlink privileges. Fresh Windows installer and portable builds have been generated from this candidate. This project has not yet been published as a source commit or GitHub Release.
+> **Project status: 0.5.2 — release candidate.** CodeScope is a Windows desktop application for read-only static analysis and interactive code visualization. TypeScript validation, 15 browser UI tests, the Electron smoke test, 11 hygiene tests, and the dependency audit (0 reported vulnerabilities) have passed. The latest full unit-test run passed 77/80; three symlink tests could not create links because this Windows session lacks symlink privileges. Fresh Windows installer and portable builds have been generated from this candidate. The source code is published in this public GitHub repository, and version 0.5.2 is available as a GitHub prerelease.
 
 ![CodeScope 0.5.2 — real Windows desktop application and bundled sample](docs/screenshot-overview.png)
 
@@ -148,4 +148,4 @@ MIT. Copyright © 2026 Arvin Rahmani. See [`LICENSE`](LICENSE) and [`THIRD_PARTY
 
 ---
 
-**Current release:** 0.5.2 · **Publication:** source commit and GitHub Release not yet published · **Repository:** https://github.com/arvin20rahmani30-glitch/CodeScope-App · **Feedback:** GitHub Issues
+**Current release:** 0.5.2 · **Publication:** public source repository and GitHub prerelease v0.5.2 · **Repository:** https://github.com/arvin20rahmani30-glitch/CodeScope-App · **Feedback:** GitHub Issues
