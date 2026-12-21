@@ -18,7 +18,7 @@
     "test:electron": "node scripts/build.mjs && node --test \"test/electron/*.electron.ts\""
   },
   "dependencies": {
-    "typescript": "^5.8.0"
+    "typescript": "^7.1.2"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
